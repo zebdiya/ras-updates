@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 92,
- "appv": "2026-12-01 v92",
- "file": "ras-drayhima-v92.upd",
- "size": 997318,
- "sha256": "477eedc983fcfd7b0d43efe35433d591170f6693dbf4011edb6e43ec99d24757",
- "notes": "شاشة المستحقات: صف لكل عقد بدل صف لكل مستأجر",
- "sig": "rwC3QS9TNjYTG4WdgP4hwEjWRGL6PyMndRptQSlEwXK0RhinlPo0Sjgax/+f+iMaNeQLrCAH6nEqA+htUbhmAA==",
+ "v": 93,
+ "appv": "2026-12-01 v93",
+ "file": "ras-drayhima-v93.upd",
+ "size": 997427,
+ "sha256": "e442979eb0cc41134bcf0b689731a449abc676e3abada79ae2551e9624515eb9",
+ "notes": "المستحقات: المتأخر الكلي لكل مستأجر ووحداته (العقد المجدد يُجمع مع السابق)",
+ "sig": "T+Z+GKreye+AqnmtM/KZi52HVND3SX8xfpsPUeA5CZXBqCk0qCujxDTSYvDiz5dRyuy5/HaJ5b6C1V0gPjeWDA==",
  "enc": "aes-256-gcm"
 }
