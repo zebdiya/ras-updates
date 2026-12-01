@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 91,
- "appv": "2026-11-29 v91",
- "file": "ras-drayhima-v91.upd",
- "size": 997159,
- "sha256": "be91ab7219dfcdfc7ad5d9b70c553dadfd1bb979f707c6b6a78fc99377c55ace",
- "notes": "v91: إصلاح خلل خطير كان يمسح البيانات عند تعثر تحميل جزء منها، وحماية من الحذف الجماعي",
- "sig": "hll4URAhZrSKQpFGk5ICd4+ja5j8GbeOpl2NnCin/l5aCHPd5+1dnHnLwhWPWZ3EBGwECumAqBX5k/4/HjMCBw==",
+ "v": 92,
+ "appv": "2026-12-01 v92",
+ "file": "ras-drayhima-v92.upd",
+ "size": 997318,
+ "sha256": "477eedc983fcfd7b0d43efe35433d591170f6693dbf4011edb6e43ec99d24757",
+ "notes": "شاشة المستحقات: صف لكل عقد بدل صف لكل مستأجر",
+ "sig": "IJu11LL4yvj3xvWWSR4p9rI81JNGqDHsdg0A71Ce6sYERkO8cVKZUsnFbrmMbSIXz2tbT8ohpzkFQD1LKDMuAQ==",
  "enc": "aes-256-gcm"
 }
