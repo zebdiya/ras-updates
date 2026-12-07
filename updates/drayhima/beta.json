@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 93,
- "appv": "2026-12-01 v93",
- "file": "ras-drayhima-v93.upd",
- "size": 997427,
- "sha256": "e442979eb0cc41134bcf0b689731a449abc676e3abada79ae2551e9624515eb9",
- "notes": "المستحقات: المتأخر الكلي لكل مستأجر ووحداته (العقد المجدد يُجمع مع السابق)",
- "sig": "T+Z+GKreye+AqnmtM/KZi52HVND3SX8xfpsPUeA5CZXBqCk0qCujxDTSYvDiz5dRyuy5/HaJ5b6C1V0gPjeWDA==",
+ "v": 94,
+ "appv": "2026-12-03 v94",
+ "file": "ras-drayhima-v94.upd",
+ "size": 1001257,
+ "sha256": "242cce0f2abea127fe6a9115ae1c1a294cb61834fc4d8511c62ceab0ac10fec6",
+ "notes": "تحديث v94: بطاقة «مطالبة هيوج» (عرض فقط)، وفي «المستحقات» تظهر الكهرباء في عمود مستقل ولا تختلط بالإيجار.",
+ "sig": "xcPxzA8pb5+TnKNup20ZFMJjZS1VNcnSAsgofN7Gu61kZra7c5kMTUWvjCIG7MwmRTPMJYB20ZRrjJ1/7RxLBQ==",
  "enc": "aes-256-gcm"
 }
