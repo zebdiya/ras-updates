@@ -1,12 +1,12 @@
 {
   "product": "qitaa",
   "channel": "stable",
-  "v": 8,
-  "name": "2.6",
-  "notes": "قائمة جانبية جديدة: أيقونات ومجموعات قابلة للطي ومسميات أوضح وبحث في القائمة وزر بيع سريع وتصغير إلى أيقونات؛ رأس فاتورة البيع في مربعين وإخفاء التكلفة والربح افتراضيًا؛ زر «إيصال كاشير»؛ طباعة النافذة وحدها؛ إصلاح زر التحديث في ويندوز ورسالة واضحة بسبب أي فشل",
-  "file": "qitaa-v8.upd",
-  "sha256": "7e96e7987379c8566281a9aedfc600f0e6c6a9038e05a5ecd9d63050b0d1fbd8",
-  "size": 346718,
+  "v": 9,
+  "name": "2.7",
+  "notes": "نماذج فاتورة جديدة (عصري افتراضيًا، كلاسيكي، مختصر) من الإعدادات، مع الشعار والاسم بالإنجليزي ونص أسفل الفاتورة؛ إيصال كاشير محسّن؛ مرتجع المبيعات بعنوان «فاتورة مرتجع» وتحته «إشعار دائن مبسط»",
+  "file": "qitaa-v9.upd",
+  "sha256": "aba885e3577ba01bfe971dfba97c97949ea1a05fb166ff0606751a7940961803",
+  "size": 349963,
   "enc": "aes-256-gcm",
-  "sig": "DUC/TIHF0/h51G4heS9S1R4MTHFInc1C4CHZevPSGjZHldAgm46B0nmDCffEETjd3QmXlc1shN/25XkJE4o5Aw=="
+  "sig": "GAjy8pfPu6Qyz45xN/nMCV865sMD9k1FVXfWYMbZiBifgqewSfi6gwlgfliNt8uRSzRAAfLzmUfWzIbMtBgwAQ=="
 }
