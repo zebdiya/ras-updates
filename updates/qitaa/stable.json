@@ -1,12 +1,12 @@
 {
   "product": "qitaa",
   "channel": "stable",
-  "v": 6,
-  "name": "2.4",
-  "notes": "محاذاة خانات النسب تحت عناوينها مباشرة في صفحة التسعير بنسبة الربح، ومربعات اختيار بحجم طبيعي في الجداول",
-  "file": "qitaa-v6.upd",
-  "sha256": "cb13d9057c0d86c55fe303dfc630c513a5fdec00bcd5c0763fd2f21517a0be05",
-  "size": 338544,
+  "v": 7,
+  "name": "2.5",
+  "notes": "فاتورة البيع تعرض أصناف المخزون بمجرد الضغط على خانة البحث، واكتشاف عملة ملف الحاوية (دولار/يوان) تلقائيًا عند الاستيراد",
+  "file": "qitaa-v7.upd",
+  "sha256": "5a0edb0c0398d6689139679ba9d6650d13374eafe9ec9306c65a2ab697ac33e5",
+  "size": 339165,
   "enc": "aes-256-gcm",
-  "sig": "OHDshscdod5mhI2WOg3VWQ/VkfHAVnsTKkQkpfr7WFhhWHPg8JQYKa4rEGayfFAUtDjeLgDHkC1VBD9Xfn0IBg=="
+  "sig": "nL4eb7OywlrbzFUkDoBSheF0l7QICNkTcADTVfCBSkR606s7OAf02+VdN5zri7fmzjecR2nEFT1UskPw2LvRCA=="
 }
