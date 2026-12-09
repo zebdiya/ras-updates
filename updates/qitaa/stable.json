@@ -1,12 +1,12 @@
 {
   "product": "qitaa",
   "channel": "stable",
-  "v": 9,
-  "name": "2.7",
-  "notes": "نماذج فاتورة جديدة (عصري افتراضيًا، كلاسيكي، مختصر) من الإعدادات، مع الشعار والاسم بالإنجليزي ونص أسفل الفاتورة؛ إيصال كاشير محسّن؛ مرتجع المبيعات بعنوان «فاتورة مرتجع» وتحته «إشعار دائن مبسط»",
-  "file": "qitaa-v9.upd",
-  "sha256": "aba885e3577ba01bfe971dfba97c97949ea1a05fb166ff0606751a7940961803",
-  "size": 349963,
+  "v": 11,
+  "name": "2.9",
+  "notes": "تقارير المحل الجديدة: لوحة الأداء بالرسوم البيانية، أرباح القطع والماركات، البضاعة الراكدة، اقتراح طلبية الاستيراد مع ملف Excel للمورد، وأعمار الديون مع تذكير واتساب؛ وإصلاح جذري للتحديث من الإعدادات في ويندوز",
+  "file": "qitaa-v11.upd",
+  "sha256": "17785201504323d6637fc7990f6b79656853e6f32b0f9fcdcffa282aaf7b96fa",
+  "size": 383160,
   "enc": "aes-256-gcm",
-  "sig": "GAjy8pfPu6Qyz45xN/nMCV865sMD9k1FVXfWYMbZiBifgqewSfi6gwlgfliNt8uRSzRAAfLzmUfWzIbMtBgwAQ=="
+  "sig": "8XStbXLJupTK3JkIJeRWHVBuCj+p8jPqFdWThMC5EresGfdMuAExOiGZWkrN39MhDR7ZKQB5KHVd+ZGcfDEEDA=="
 }
