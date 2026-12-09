@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 96,
- "appv": "2026-12-09 v96",
- "file": "ras-drayhima-v96.upd",
- "size": 1004727,
- "sha256": "ffef48ed1d53c4e5b2d876bc8c5e040afb37066eb1957b024b0360c9ea2d1a64",
- "notes": "v96: صفحة «حالة المالك» للعرض فقط، وإخفاء شريط الإقفال عن حساب عرض فقط",
- "sig": "Ti+zF403VKt6Y2uyHEnTg8wS2z7E+SZqOHiNfBbOcqh4R0Cyt/fK8aGHYhJMDKLoMqOkS06iBUv3nQlGxV9yAA==",
+ "v": 97,
+ "appv": "2026-12-09 v97",
+ "file": "ras-drayhima-v97.upd",
+ "size": 1004101,
+ "sha256": "9a0a424970ee33855a88350d8a943e7f0fe8197daadf1cd8b2ac6d29ed035b4b",
+ "notes": "v97: شاشة نقدية داود تعرض ما سحبه داود فقط",
+ "sig": "iMAPLBwHmNj0JPGujHVnDn8fJ5PzPDcotQGmtPknKVaffc3KepwqcjOhrAh0lRnWEkTEsYvbyPwXJjqNLqogAg==",
  "enc": "aes-256-gcm"
 }
