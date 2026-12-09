@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 94,
- "appv": "2026-12-03 v94",
- "file": "ras-drayhima-v94.upd",
- "size": 1001257,
- "sha256": "242cce0f2abea127fe6a9115ae1c1a294cb61834fc4d8511c62ceab0ac10fec6",
- "notes": "تحديث v94: بطاقة «مطالبة هيوج» (عرض فقط)، وفي «المستحقات» تظهر الكهرباء في عمود مستقل ولا تختلط بالإيجار.",
- "sig": "n1rDO1StBPwd5ZAxR/pRzy89A1FlvhcPa0RyVcE5YZbIxqSptxzbWZFZJZbkTmM/6ulzTbVcRu6Akti9JYhCAg==",
+ "v": 95,
+ "appv": "2026-12-09 v95",
+ "file": "ras-drayhima-v95.upd",
+ "size": 1002064,
+ "sha256": "56d2e64c7d15cfe83a53465b42ce2e30cd3c7969305decf6f6abdb4c2c7cba96",
+ "notes": "لوحة الوحدات: المجموعات مطوية وتُفتح وتُغلق بالضغط على عنوانها، مع ترتيب جديد: ورش ثم محلات ثم شقق أ ثم ملاحق أ ثم شقق ب ثم ملاحق ب",
+ "sig": "MqDG/EEiQS7uGFZaJCqlWQZ4BXK91Dflvs8zm2+a5O2umep+akF5Ewaqv77Mc7eZT7bScdD55MD1xw5Hkg71Ag==",
  "enc": "aes-256-gcm"
 }
