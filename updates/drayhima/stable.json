@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 95,
- "appv": "2026-12-09 v95",
- "file": "ras-drayhima-v95.upd",
- "size": 1002064,
- "sha256": "56d2e64c7d15cfe83a53465b42ce2e30cd3c7969305decf6f6abdb4c2c7cba96",
- "notes": "لوحة الوحدات: المجموعات مطوية وتُفتح وتُغلق بالضغط على عنوانها، مع ترتيب جديد: ورش ثم محلات ثم شقق أ ثم ملاحق أ ثم شقق ب ثم ملاحق ب",
- "sig": "MqDG/EEiQS7uGFZaJCqlWQZ4BXK91Dflvs8zm2+a5O2umep+akF5Ewaqv77Mc7eZT7bScdD55MD1xw5Hkg71Ag==",
+ "v": 96,
+ "appv": "2026-12-09 v96",
+ "file": "ras-drayhima-v96.upd",
+ "size": 1004727,
+ "sha256": "ffef48ed1d53c4e5b2d876bc8c5e040afb37066eb1957b024b0360c9ea2d1a64",
+ "notes": "v96: صفحة «حالة المالك» للعرض فقط، وإخفاء شريط الإقفال عن حساب عرض فقط",
+ "sig": "Ti+zF403VKt6Y2uyHEnTg8wS2z7E+SZqOHiNfBbOcqh4R0Cyt/fK8aGHYhJMDKLoMqOkS06iBUv3nQlGxV9yAA==",
  "enc": "aes-256-gcm"
 }
