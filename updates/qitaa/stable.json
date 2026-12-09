@@ -1,12 +1,12 @@
 {
   "product": "qitaa",
   "channel": "stable",
-  "v": 7,
-  "name": "2.5",
-  "notes": "فاتورة البيع تعرض أصناف المخزون بمجرد الضغط على خانة البحث، واكتشاف عملة ملف الحاوية (دولار/يوان) تلقائيًا عند الاستيراد",
-  "file": "qitaa-v7.upd",
-  "sha256": "5a0edb0c0398d6689139679ba9d6650d13374eafe9ec9306c65a2ab697ac33e5",
-  "size": 339165,
+  "v": 8,
+  "name": "2.6",
+  "notes": "قائمة جانبية جديدة: أيقونات ومجموعات قابلة للطي ومسميات أوضح وبحث في القائمة وزر بيع سريع وتصغير إلى أيقونات؛ رأس فاتورة البيع في مربعين وإخفاء التكلفة والربح افتراضيًا؛ زر «إيصال كاشير»؛ طباعة النافذة وحدها؛ إصلاح زر التحديث في ويندوز ورسالة واضحة بسبب أي فشل",
+  "file": "qitaa-v8.upd",
+  "sha256": "7e96e7987379c8566281a9aedfc600f0e6c6a9038e05a5ecd9d63050b0d1fbd8",
+  "size": 346718,
   "enc": "aes-256-gcm",
-  "sig": "nL4eb7OywlrbzFUkDoBSheF0l7QICNkTcADTVfCBSkR606s7OAf02+VdN5zri7fmzjecR2nEFT1UskPw2LvRCA=="
+  "sig": "DUC/TIHF0/h51G4heS9S1R4MTHFInc1C4CHZevPSGjZHldAgm46B0nmDCffEETjd3QmXlc1shN/25XkJE4o5Aw=="
 }
