@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 98,
- "appv": "2026-12-14 v98",
- "file": "ras-drayhima-v98.upd",
- "size": 1004803,
- "sha256": "d93e71dae6795a2af630918e93824bf8596f363a08009137f5f8e2d743a2f367",
- "notes": "v98: سندات الصرف تعرض البيان أولًا مع نافذة لفتح السند، وبيان السندات يظهر في دفتري الصندوق والبنك",
- "sig": "MEEZq9ACho+vYqv06PTgFpZW9l6F5MjhHqd8aw61m5uHChSmvbU03HSvsdOh2uQmtzu08kPfpNzUVQhZEAqWAw==",
+ "v": 99,
+ "appv": "2026-12-14 v99",
+ "file": "ras-drayhima-v99.upd",
+ "size": 1006321,
+ "sha256": "724e03555b9338062575ad0bb8c074866424f1a8545fe872c89b58555b2ccea6",
+ "notes": "v99: الصندوق والبنك وسندات الصرف تفتح السند بدل القيد، وزر إصدار سند صرف للمصروفات المكتوبة في الدفتر",
+ "sig": "AEr/hOINvnNoTAekhfoXrN+AK65sj9Dl4TqH3TkHRVXxLqDnIlbesl8O9ESdjZPfKo4+do5nOi5C/qIK/GPbCg==",
  "enc": "aes-256-gcm"
 }
