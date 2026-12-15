@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 99,
- "appv": "2026-12-14 v99",
- "file": "ras-drayhima-v99.upd",
- "size": 1006321,
- "sha256": "724e03555b9338062575ad0bb8c074866424f1a8545fe872c89b58555b2ccea6",
- "notes": "v99: الصندوق والبنك وسندات الصرف تفتح السند بدل القيد، وزر إصدار سند صرف للمصروفات المكتوبة في الدفتر",
- "sig": "AEr/hOINvnNoTAekhfoXrN+AK65sj9Dl4TqH3TkHRVXxLqDnIlbesl8O9ESdjZPfKo4+do5nOi5C/qIK/GPbCg==",
+ "v": 100,
+ "appv": "2026-12-14 v100",
+ "file": "ras-drayhima-v100.upd",
+ "size": 1006929,
+ "sha256": "ec7455c4bb163111ef6aaca6b5a10b8ccc436e6ecd3e03a53254808db2ff3ae0",
+ "notes": "v100: تعديل المستفيد والبيان على سند الصرف، واقتراح أسماء المستفيدين",
+ "sig": "jAiTKQ9KgffyeCFfi5oZORMsFJXkqLCfmW5nP0vyoYGKSU6vOYRqwZsjVgnRJu9u507Cx4kVuirToJcypYRaDw==",
  "enc": "aes-256-gcm"
 }
