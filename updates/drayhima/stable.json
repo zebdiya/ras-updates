@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 101,
- "appv": "2026-12-15 v101",
- "file": "ras-drayhima-v101.upd",
- "size": 1007391,
- "sha256": "1125726138bafd18bad83564ed27255e0cbb4d9d294aa0ffe6b1d4bb2685bc26",
- "notes": "v101: تعديل نوع المصروف على سند الصرف",
- "sig": "7cDbCmANBdVDWnW8VznaGKWys5wMFyVht/SJoxJMBqO63cN7qCELK4gbIg77dpW7mPAX99ao39533dlJChasCw==",
+ "v": 102,
+ "appv": "2026-12-15 v102",
+ "file": "ras-drayhima-v102.upd",
+ "size": 1007726,
+ "sha256": "1ec0dcd7112901f3b59d2c26a2580a612b5e532b9e676f2745ce8e5afd08b7b6",
+ "notes": "v102: سند القبض يسدّد الإيجار فقط وخانة لسداد فاتورة الكهرباء بسند مستقل",
+ "sig": "tk83Ao6HnDzrmwcb7KhssKOcx2f2nRiFkgycV2Rf+CK1lL4SBt38OZUmnAbFnFrgUSOWJ2qqQXILz88S8diKBA==",
  "enc": "aes-256-gcm"
 }
