@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 102,
- "appv": "2026-12-15 v102",
- "file": "ras-drayhima-v102.upd",
- "size": 1007726,
- "sha256": "1ec0dcd7112901f3b59d2c26a2580a612b5e532b9e676f2745ce8e5afd08b7b6",
- "notes": "v102: سند القبض يسدّد الإيجار فقط وخانة لسداد فاتورة الكهرباء بسند مستقل",
- "sig": "tk83Ao6HnDzrmwcb7KhssKOcx2f2nRiFkgycV2Rf+CK1lL4SBt38OZUmnAbFnFrgUSOWJ2qqQXILz88S8diKBA==",
+ "v": 103,
+ "appv": "2026-12-19 v103",
+ "file": "ras-drayhima-v103.upd",
+ "size": 1009176,
+ "sha256": "87d9aa68085c1d830baf28aa60b40f6022b4d0e3a7ff3cfa1d2b3e30374a0df7",
+ "notes": "v103: الوحدة التي انتهى عقدها بدون تجديد تظهر «منتهٍ — لم يُسلَّم» حتى تضغط «تم التسليم»",
+ "sig": "Dp7/K209ntUEtDzEGgaNj9e0yMx2t7Yrh3qbZ+yV8xlq5LQUSaebg1oG2XefyZY4bx0q216ygf9Klp4x0bL/CQ==",
  "enc": "aes-256-gcm"
 }
