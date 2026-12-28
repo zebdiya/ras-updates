@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 108,
- "appv": "2026-12-28 v108",
- "file": "ras-drayhima-v108.upd",
- "size": 1012207,
- "sha256": "bf75ff7011f55c1696a0bc38f5d4bb79da07643cb8b82e5e3e48bf1360a7c7e0",
- "notes": "بطاقة المستحق لهيوج: أُزيل صندوق «تسوية يدوية».",
- "sig": "ZpG80vZb+rqizK41P8Yd81aXXU4wckPamWbJdYx8E2z5Bnf2swr7jKpyDjgPlwjUxA3jGhnX2X127wnxH4QTDQ==",
+ "v": 109,
+ "appv": "2026-12-28 v109",
+ "file": "ras-drayhima-v109.upd",
+ "size": 1014254,
+ "sha256": "4b00c28ed6eb0d7800b2864a7e0d2efd6741454db21e4679bfabbbe75adf2896",
+ "notes": "صفحة الهيوج: قسم «المستحق لنا على الهيوج» (كشف مطالبة كامل بالفواتير والرواتب وحالة كل بند، مع طباعة) — فارغ حتى الاجتماع",
+ "sig": "FlqH2J5UO6FxkdyHakccFKC+ZOYZMvdP3E+VcxQqV2LSYWEArSqzXPG6mz9aEZRV/sPTBdHOwu7bzbwp+QdNAw==",
  "enc": "aes-256-gcm"
 }
