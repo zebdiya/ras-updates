@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 109,
- "appv": "2026-12-28 v109",
- "file": "ras-drayhima-v109.upd",
- "size": 1014254,
- "sha256": "4b00c28ed6eb0d7800b2864a7e0d2efd6741454db21e4679bfabbbe75adf2896",
- "notes": "صفحة الهيوج: قسم «المستحق لنا على الهيوج» (كشف مطالبة كامل بالفواتير والرواتب وحالة كل بند، مع طباعة) — فارغ حتى الاجتماع",
- "sig": "b3fdB+IEngcZlPOiv8yIkOB+oh5t5QQPEPjlL1LI22Bj89yXIqhWR22VYop2mIZDe5ojozJEwKXJs+PRzlSKDQ==",
+ "v": 110,
+ "appv": "2026-12-28 v110",
+ "file": "ras-drayhima-v110.upd",
+ "size": 1014597,
+ "sha256": "4b86432538bf3102b89e9fef1857f359f59b7f73cf7a2e34908945b96869580c",
+ "notes": "إصلاح الطباعة وحفظ PDF للتقارير العريضة (المستحقات والعقود وغيرها): الجدول يناسب الورقة ولا يُقصّ طرفه",
+ "sig": "Xno7Yi6qGfREjTHCZPgVm/2JADMm9YVjlR1GR/jlNeOJM57gPKageoWwkvUDolhpuEkarGTEk+U12ZG0fDPjBg==",
  "enc": "aes-256-gcm"
 }
