@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 104,
- "appv": "2026-12-27 v104",
- "file": "ras-drayhima-v104.upd",
- "size": 1010748,
- "sha256": "f4f536fa2dd52572044e050bccd3230ab12363586135cef77e002ef8917e7c43",
- "notes": "صفحة «الهيوج» صارت قسمين: ما حصّله الهيوج وتحته عمولته، ثم ما حُصّل بتحويل أو منصة إيجار وتحته عمولته. عرض فقط ولا يغيّر أي رقم.",
- "sig": "LFHKIaUJ1kOoj8G8Ny5OtK2vO8eEzekDMA7T3RfwoPmVA62teqXe7N/8bXI14UMBvw58xJ1vnZJSdN0Ng1XmCA==",
+ "v": 105,
+ "appv": "2026-12-28 v105",
+ "file": "ras-drayhima-v105.upd",
+ "size": 1012177,
+ "sha256": "4ca96f061645eee40a818fbf1cad4e1b9c91553d18b50403bd015aab6b9d7605",
+ "notes": "صفحة الهيوج تظهر الآن بنفس أرقام كشفهم (مع بنود رصيد سابق 2025 للعرض فقط). وفي التقارير ← تقارير إضافية تبويب جديد «مطابقة كشف الهيوج» لمقارنة كل رقم بكشفهم.",
+ "sig": "zAw0a3c3GVp63NI1ZL2fyneJdHuFh+QY+avDmrK3lva9XNhTaP801Wa6NIzQnW7+ubJjRb+SN6mELf+/rPTbBw==",
  "enc": "aes-256-gcm"
 }
