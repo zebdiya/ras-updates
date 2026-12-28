@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 110,
- "appv": "2026-12-28 v110",
- "file": "ras-drayhima-v110.upd",
- "size": 1014597,
- "sha256": "4b86432538bf3102b89e9fef1857f359f59b7f73cf7a2e34908945b96869580c",
- "notes": "إصلاح الطباعة وحفظ PDF للتقارير العريضة (المستحقات والعقود وغيرها): الجدول يناسب الورقة ولا يُقصّ طرفه",
- "sig": "Xno7Yi6qGfREjTHCZPgVm/2JADMm9YVjlR1GR/jlNeOJM57gPKageoWwkvUDolhpuEkarGTEk+U12ZG0fDPjBg==",
+ "v": 111,
+ "appv": "2026-12-28 v111",
+ "file": "ras-drayhima-v111.upd",
+ "size": 1015878,
+ "sha256": "0366d1d51c10d3317c904d9ab1792a5735c23bb48b3d408fbc5127e88c943f0e",
+ "notes": "صفحة الهيوج: خانة «إدارة الأملاك لكل مستأجر» (بنود كشف الهيوج على منصة إيجار مجمّعة على كل مستأجر مع المجموع)",
+ "sig": "n0EN3zX3C4VLNSPhI2oLnEQAyGMGMwVQSZSmV2+0pCJvHIy972aQQu5Kbsx3IViv6g+5szpeyI6D6S6et3l8Aw==",
  "enc": "aes-256-gcm"
 }
