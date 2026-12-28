@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 106,
- "appv": "2026-12-28 v106",
- "file": "ras-drayhima-v106.upd",
- "size": 1012394,
- "sha256": "6e85a44f193748de727897b6d2b5846fcbef794062ed76501bcf365a8c123395",
- "notes": "ترتيب جديد لصفحة الهيوج: المحصَّل ثم عمولته، ثم المبالغ المحصّلة بتحويل أو منصة إيجار، ثم المستحق للهيوج عليها، ثم تفصيل الدفعات، وأخيرًا تسوية دفعة.",
- "sig": "I/0dMmiyv6m88nTXDH2p+xBs3/x7DsWSZ99YZ5MsVW4Jjc2JKqMNVhqcqJ+Z2JzSE88r8SVNYLruPv4rO3wtAQ==",
+ "v": 107,
+ "appv": "2026-12-28 v107",
+ "file": "ras-drayhima-v107.upd",
+ "size": 1012534,
+ "sha256": "8f1ef5f04e1345ea069ce3a883d85eee8a4e8dacacd7234a47fd672921f9e3ec",
+ "notes": "صفحة الهيوج: جدول المستأجرين والمبالغ في القسم ٢ صار خانة تُفتح وتُغلق.",
+ "sig": "J0rH2Vl/Nb2F0E+DhNVw6FDFlextWVCG2kJKViGcOTp4zBuZx/i+PjaBctpV+OIZbIpx/MJ+fbQHKoUY7FDgBA==",
  "enc": "aes-256-gcm"
 }
