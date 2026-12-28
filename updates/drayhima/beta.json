@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 105,
- "appv": "2026-12-28 v105",
- "file": "ras-drayhima-v105.upd",
- "size": 1012177,
- "sha256": "4ca96f061645eee40a818fbf1cad4e1b9c91553d18b50403bd015aab6b9d7605",
- "notes": "صفحة الهيوج تظهر الآن بنفس أرقام كشفهم (مع بنود رصيد سابق 2025 للعرض فقط). وفي التقارير ← تقارير إضافية تبويب جديد «مطابقة كشف الهيوج» لمقارنة كل رقم بكشفهم.",
- "sig": "mmunZy3hAeXnoWGyL7Goyusvys1CQLBJP0zDhSenRzd7wuEis5h3dhCuy0vo0fhLg6cRD6cObdPQFDiHjZfcCg==",
+ "v": 106,
+ "appv": "2026-12-28 v106",
+ "file": "ras-drayhima-v106.upd",
+ "size": 1012394,
+ "sha256": "6e85a44f193748de727897b6d2b5846fcbef794062ed76501bcf365a8c123395",
+ "notes": "ترتيب جديد لصفحة الهيوج: المحصَّل ثم عمولته، ثم المبالغ المحصّلة بتحويل أو منصة إيجار، ثم المستحق للهيوج عليها، ثم تفصيل الدفعات، وأخيرًا تسوية دفعة.",
+ "sig": "79AYm1ZnojUOhaU3+qQoUHvnp0a7mQaSVbE0TmnITU0K/V5LB7N0P2F6tbIUdeOaNHvnAgJ9Nay8AKqY2dvSAw==",
  "enc": "aes-256-gcm"
 }
