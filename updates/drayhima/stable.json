@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 112,
- "appv": "2026-12-30 v112",
- "file": "ras-drayhima-v112.upd",
- "size": 1021386,
- "sha256": "3b22df171aa8276f0a08176630b5bd395f6da969c15c4764a289b5946570e742",
- "notes": "v112: تعديل سند القبض (مبلغ/تاريخ/بيان) وسند الصرف (مبلغ/تاريخ)، مرفقات للسندات، سطور إكسل للبنك والصندوق",
- "sig": "h1Beudnt3DPfcpKUbEUxm7CbfhXYtXCE7J6VXEZ7TLrZH6Y8sFHwIohV89hg1BrK+Va7BAvs3+ogyTNvXdv4Aw==",
+ "v": 113,
+ "appv": "2026-12-30 v113",
+ "file": "ras-drayhima-v113.upd",
+ "size": 1029296,
+ "sha256": "4ef15e65dc44a84ac7dbfdde3248fce831b246fa6bd7917e77dabcd6bb5a9d30",
+ "notes": "v113: مطابقة معاملات منصة إيجار (ملف Transactions) مع سندات القبض، وبطاقة قيود البنك التي لم تظهر في كشف الأهلي، وقارئ Excel داخلي",
+ "sig": "DNqAUyRktGJfvvT3ncZvbFV0Jk+qA8fsDRTaU2R+8Ae7ovpu8yG5tI4jUCo0kE/Tkqhi+BydiCc9eR0Xb7MWAg==",
  "enc": "aes-256-gcm"
 }
