@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 113,
- "appv": "2026-12-30 v113",
- "file": "ras-drayhima-v113.upd",
- "size": 1029296,
- "sha256": "4ef15e65dc44a84ac7dbfdde3248fce831b246fa6bd7917e77dabcd6bb5a9d30",
- "notes": "v113: مطابقة معاملات منصة إيجار (ملف Transactions) مع سندات القبض، وبطاقة قيود البنك التي لم تظهر في كشف الأهلي، وقارئ Excel داخلي",
- "sig": "DNqAUyRktGJfvvT3ncZvbFV0Jk+qA8fsDRTaU2R+8Ae7ovpu8yG5tI4jUCo0kE/Tkqhi+BydiCc9eR0Xb7MWAg==",
+ "v": 114,
+ "appv": "2026-12-30 v114",
+ "file": "ras-drayhima-v114.upd",
+ "size": 1036284,
+ "sha256": "fdf22f61132dcad9f5aabe156dc5c8bbb950e91022e31eb72695fcd2fa8905ec",
+ "notes": "v114: استيراد كشف الهيوج (Excel) مع فحوص سلامة ومقارنة شهرية وتحديث أرقام الكشف وبنود منصة إيجار",
+ "sig": "l8/uu20sECD5bPc83hp/xUhrb32rhTxEkXH3iYUzbUmmkQ3idcCS7M8fm1m58VgANP4fFvJb64jlD5fa5/xeBw==",
  "enc": "aes-256-gcm"
 }
