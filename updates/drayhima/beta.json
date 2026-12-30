@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 119,
- "appv": "2026-12-30 v119",
- "file": "ras-drayhima-v119.upd",
- "size": 1043620,
- "sha256": "336983d6f1eb608309e372000ca0f3d55f50eba4c6361241edbff4ab29f0331a",
- "notes": "v119: عزل اتجاه التواريخ وأسماء ملفات النسخ، تباعد أسطر الجداول والملاحظات، حقول الأرقام بلا أسهم وبحشوة موحّدة، تنبيه التأخر عنبري",
- "sig": "e31u53phibGI9g1OhWnUt+TNb6UsJTnUbe90dILOagIihvWKnoZvux0OIpX7xt7K4dbJKmURsBvE/bEwB2+MBw==",
+ "v": 120,
+ "appv": "2026-12-30 v120",
+ "file": "ras-drayhima-v120.upd",
+ "size": 1043819,
+ "sha256": "d095390c63988dabfbc17a6296d9e8e471c746cbf67be8605cf03dbdc7432bde",
+ "notes": "v120: حالة المالك تعرض كل المتأخرين (بدل 8 فقط) مع صف الإجمالي، وإيضاح عدد حوالات الهيوج المعروضة",
+ "sig": "UWVw1IepTYhzzyExY19ChTT/OBqK68laFAkPy0TbSijbQNfLUqPLHI6EARbxPGwVdXi1uaHntvlFOYMQZPGdDQ==",
  "enc": "aes-256-gcm"
 }
