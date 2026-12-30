@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 118,
- "appv": "2026-12-30 v118",
- "file": "ras-drayhima-v118.upd",
- "size": 1042961,
- "sha256": "b2f9a5fd9be58592794e986ae7509142abefedaa90595bc2b9332f1c80d463fb",
- "notes": "v118: تنسيق موحّد للأرقام والسالب (قوسين) والألوان والزوايا، شارة إقفال رفيعة بدل الشريط الأصفر، نموذج العقود بمجموعات، قائمة ⋯ في المستأجرين، قالب طباعة A4 مضبوط، حماية الحذف النهائي، مراجعة استيراد عقد إيجار",
- "sig": "lsZ2//OVtpT/8Y8YfTVbqtiyZGY7MEQhedQHxbXkg4+GK1ucY6mU1bZvOG3QYoFq0gIQfVtCCL0vr9yijYxOBQ==",
+ "v": 119,
+ "appv": "2026-12-30 v119",
+ "file": "ras-drayhima-v119.upd",
+ "size": 1043620,
+ "sha256": "336983d6f1eb608309e372000ca0f3d55f50eba4c6361241edbff4ab29f0331a",
+ "notes": "v119: عزل اتجاه التواريخ وأسماء ملفات النسخ، تباعد أسطر الجداول والملاحظات، حقول الأرقام بلا أسهم وبحشوة موحّدة، تنبيه التأخر عنبري",
+ "sig": "8iJUBAUCcXowEMO9fTqzZfDOj7+mPkjGBFFElHmjVqqtmiwMcyg9j4ZDAAlu4W8kih7VrjscwtGwSiPazlWZDg==",
  "enc": "aes-256-gcm"
 }
