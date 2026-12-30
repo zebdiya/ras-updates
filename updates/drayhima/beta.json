@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 114,
- "appv": "2026-12-30 v114",
- "file": "ras-drayhima-v114.upd",
- "size": 1036284,
- "sha256": "fdf22f61132dcad9f5aabe156dc5c8bbb950e91022e31eb72695fcd2fa8905ec",
- "notes": "v114: استيراد كشف الهيوج (Excel) مع فحوص سلامة ومقارنة شهرية وتحديث أرقام الكشف وبنود منصة إيجار",
- "sig": "mg8spj+sUf49JL113SFff68nPWpwvDCvBY3u/VbPf+A848OI4/XM3Cu3pVwhfSekJzukjsKhwp0jYmESGG3ZBg==",
+ "v": 115,
+ "appv": "2026-12-30 v115",
+ "file": "ras-drayhima-v115.upd",
+ "size": 1036558,
+ "sha256": "5e2d3e487f735e939b1996738290ef3b4aa099e8886100d5055854dd6d1546c0",
+ "notes": "v115: توحيد أرقام الرئيسية مع المستحقات (الكهرباء مفصولة) وتوحيد إجمالي الأموال في حالة المالك",
+ "sig": "ZLH5X6VTaPy1J3UotZCtTRnV0hTjk4fpV3+dR1Veocjg51iuNtooUAEVjKE4s/0Bv2TjoQbylGvQaZqeYtEWDg==",
  "enc": "aes-256-gcm"
 }
