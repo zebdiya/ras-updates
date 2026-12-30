@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 111,
- "appv": "2026-12-28 v111",
- "file": "ras-drayhima-v111.upd",
- "size": 1015878,
- "sha256": "0366d1d51c10d3317c904d9ab1792a5735c23bb48b3d408fbc5127e88c943f0e",
- "notes": "صفحة الهيوج: خانة «إدارة الأملاك لكل مستأجر» (بنود كشف الهيوج على منصة إيجار مجمّعة على كل مستأجر مع المجموع)",
- "sig": "Fq7uzxiKHdJurRDiQAUQDnka3+FnU/26OUYYaO7sJ6Iwy9P4BgzfJOXaMz5IRPvC9lsZw13zgp6yuijUWazAAw==",
+ "v": 112,
+ "appv": "2026-12-30 v112",
+ "file": "ras-drayhima-v112.upd",
+ "size": 1021386,
+ "sha256": "3b22df171aa8276f0a08176630b5bd395f6da969c15c4764a289b5946570e742",
+ "notes": "v112: تعديل سند القبض (مبلغ/تاريخ/بيان) وسند الصرف (مبلغ/تاريخ)، مرفقات للسندات، سطور إكسل للبنك والصندوق",
+ "sig": "h1Beudnt3DPfcpKUbEUxm7CbfhXYtXCE7J6VXEZ7TLrZH6Y8sFHwIohV89hg1BrK+Va7BAvs3+ogyTNvXdv4Aw==",
  "enc": "aes-256-gcm"
 }
