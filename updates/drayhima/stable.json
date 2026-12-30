@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 116,
- "appv": "2026-12-30 v116",
- "file": "ras-drayhima-v116.upd",
- "size": 1037397,
- "sha256": "beef6f6d248290f359c7c69016124e36dfe32e40b5a19152c618fcec5e4303bf",
- "notes": "v116: توضيح مسارَي الهيوج (محصَّل بتسوية / مباشر بلا تسوية) وفحص الازدواج",
- "sig": "R72AzPSxF26RMWpRba3BRoZXg5tzE1JCYFD2lA0lST3i4+qhE3L//xAdG2EZ2UZK3Z1ns3STjeGSNwuCtAF0Bg==",
+ "v": 118,
+ "appv": "2026-12-30 v118",
+ "file": "ras-drayhima-v118.upd",
+ "size": 1042961,
+ "sha256": "b2f9a5fd9be58592794e986ae7509142abefedaa90595bc2b9332f1c80d463fb",
+ "notes": "v118: تنسيق موحّد للأرقام والسالب (قوسين) والألوان والزوايا، شارة إقفال رفيعة بدل الشريط الأصفر، نموذج العقود بمجموعات، قائمة ⋯ في المستأجرين، قالب طباعة A4 مضبوط، حماية الحذف النهائي، مراجعة استيراد عقد إيجار",
+ "sig": "lsZ2//OVtpT/8Y8YfTVbqtiyZGY7MEQhedQHxbXkg4+GK1ucY6mU1bZvOG3QYoFq0gIQfVtCCL0vr9yijYxOBQ==",
  "enc": "aes-256-gcm"
 }
