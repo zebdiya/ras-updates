@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 115,
- "appv": "2026-12-30 v115",
- "file": "ras-drayhima-v115.upd",
- "size": 1036558,
- "sha256": "5e2d3e487f735e939b1996738290ef3b4aa099e8886100d5055854dd6d1546c0",
- "notes": "v115: توحيد أرقام الرئيسية مع المستحقات (الكهرباء مفصولة) وتوحيد إجمالي الأموال في حالة المالك",
- "sig": "ZLH5X6VTaPy1J3UotZCtTRnV0hTjk4fpV3+dR1Veocjg51iuNtooUAEVjKE4s/0Bv2TjoQbylGvQaZqeYtEWDg==",
+ "v": 116,
+ "appv": "2026-12-30 v116",
+ "file": "ras-drayhima-v116.upd",
+ "size": 1037397,
+ "sha256": "beef6f6d248290f359c7c69016124e36dfe32e40b5a19152c618fcec5e4303bf",
+ "notes": "v116: توضيح مسارَي الهيوج (محصَّل بتسوية / مباشر بلا تسوية) وفحص الازدواج",
+ "sig": "teLkW+EtYWsmIBm8Nq9FdhTvrJwqxTp1pZhg/EtNfomuAi03RTdTjuG4WEnC3Eq1MSVjbkChbWoCRvTwXmvtAg==",
  "enc": "aes-256-gcm"
 }
