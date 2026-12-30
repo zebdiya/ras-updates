@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "stable",
- "v": 120,
- "appv": "2026-12-30 v120",
- "file": "ras-drayhima-v120.upd",
- "size": 1043819,
- "sha256": "d095390c63988dabfbc17a6296d9e8e471c746cbf67be8605cf03dbdc7432bde",
- "notes": "v120: حالة المالك تعرض كل المتأخرين (بدل 8 فقط) مع صف الإجمالي، وإيضاح عدد حوالات الهيوج المعروضة",
- "sig": "CfD9Dm90vaK24QSC5Z45Nz3soA6DVp+RqC1VktAVukWqj0Dl/MgwCbFSS+AfshOWkEroRPRlfc/o9gC+cl1EAQ==",
+ "v": 121,
+ "appv": "2026-12-30 v121",
+ "file": "ras-drayhima-v121.upd",
+ "size": 1043915,
+ "sha256": "6e8938e221f06cc410b0c8a94fde4c9bee7ed546288023e83cfa53e25b058c4b",
+ "notes": "v121: حذف المستأجر للمدير فقط وتحت حماية الدفاتر، إخفاء شارة الإقفال في الرئيسية، افتتاحية أبسط لشرح الهيوج",
+ "sig": "slODMjuOLZCVNJZYtfmmGcAbplFHmV8I9baUW9EHLyf09Q7L7Rsyg6dXbhkKEMXmsvYx43RyZFERO9i/q/owAg==",
  "enc": "aes-256-gcm"
 }
