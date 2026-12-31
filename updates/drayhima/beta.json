@@ -1,12 +1,12 @@
 {
  "edition": "drayhima",
  "channel": "beta",
- "v": 123,
- "appv": "2026-12-30 v123",
- "file": "ras-drayhima-v123.upd",
- "size": 1055911,
- "sha256": "23a6345669fc6b4d0d025739dd7720ac1b3f20eabad77dcb8ee81f96fb22d56f",
- "notes": "v123: حزمة المحاسب (Excel)، سجل المتابعة + رسالة واتساب أغنى، Ctrl+K، قائمة ⋯ عائمة",
- "sig": "1w06gW3zeA6rjdcMMKmeuVx39Wd2bir8lDwMYC7ASpxhXT6odyqcLmukCd8ahCAQDLSf9SPgdWq8QqCzuHNKCA==",
+ "v": 124,
+ "appv": "2026-12-31 v124",
+ "file": "ras-drayhima-v124.upd",
+ "size": 1056264,
+ "sha256": "73f3c658b16f4a634ac54c78bc71e3c40b1e53a3f39154bb57e65e8fa7ab114e",
+ "notes": "إصلاح عرض الجوال: الشريط العلوي لا يتجاوز الشاشة في الوضع المشترك (شارة الإقفال مختصرة، أيقونة الحفظ، القائمة الجانبية المغلقة مخفية)",
+ "sig": "KhDvNh1g24s5gr9f2aEsDFCfG5GC/HSoSVPiGNyylu3taXzpDwmKYv5RNPsxOYx4BIbMswvivRT3prvmjs+XDQ==",
  "enc": "aes-256-gcm"
 }
